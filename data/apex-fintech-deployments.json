@@ -1,0 +1,282 @@
+[
+  {
+    "id": "dep-ape-001",
+    "commit_at": "2025-07-01T16:00:00.000Z",
+    "deployed_at": "2025-07-02T10:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-002",
+    "commit_at": "2025-07-02T21:00:00.000Z",
+    "deployed_at": "2025-07-03T15:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-ape-003",
+    "commit_at": "2025-07-06T09:00:00.000Z",
+    "deployed_at": "2025-07-06T23:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-ape-004",
+    "commit_at": "2025-07-09T04:00:00.000Z",
+    "deployed_at": "2025-07-09T11:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-005",
+    "commit_at": "2025-07-09T13:00:00.000Z",
+    "deployed_at": "2025-07-10T07:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-006",
+    "commit_at": "2025-07-11T12:00:00.000Z",
+    "deployed_at": "2025-07-12T01:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-007",
+    "commit_at": "2025-07-13T15:00:00.000Z",
+    "deployed_at": "2025-07-14T10:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-008",
+    "commit_at": "2025-07-14T12:00:00.000Z",
+    "deployed_at": "2025-07-14T23:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-009",
+    "commit_at": "2025-07-17T03:00:00.000Z",
+    "deployed_at": "2025-07-17T16:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-010",
+    "commit_at": "2025-07-19T01:00:00.000Z",
+    "deployed_at": "2025-07-19T09:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-011",
+    "commit_at": "2025-07-19T11:00:00.000Z",
+    "deployed_at": "2025-07-20T07:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-012",
+    "commit_at": "2025-07-21T04:00:00.000Z",
+    "deployed_at": "2025-07-21T23:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-ape-013",
+    "commit_at": "2025-07-24T01:00:00.000Z",
+    "deployed_at": "2025-07-24T08:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-014",
+    "commit_at": "2025-07-25T03:00:00.000Z",
+    "deployed_at": "2025-07-25T20:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-015",
+    "commit_at": "2025-07-26T22:00:00.000Z",
+    "deployed_at": "2025-07-27T13:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-016",
+    "commit_at": "2025-07-29T23:00:00.000Z",
+    "deployed_at": "2025-07-30T10:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-ape-017",
+    "commit_at": "2025-08-02T02:00:00.000Z",
+    "deployed_at": "2025-08-02T14:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-018",
+    "commit_at": "2025-08-04T06:00:00.000Z",
+    "deployed_at": "2025-08-05T03:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-019",
+    "commit_at": "2025-08-06T16:00:00.000Z",
+    "deployed_at": "2025-08-07T03:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-ape-020",
+    "commit_at": "2025-08-07T20:00:00.000Z",
+    "deployed_at": "2025-08-08T03:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-021",
+    "commit_at": "2025-08-09T20:00:00.000Z",
+    "deployed_at": "2025-08-10T14:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-022",
+    "commit_at": "2025-08-12T13:00:00.000Z",
+    "deployed_at": "2025-08-12T22:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-023",
+    "commit_at": "2025-08-13T07:00:00.000Z",
+    "deployed_at": "2025-08-13T10:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-024",
+    "commit_at": "2025-08-15T23:00:00.000Z",
+    "deployed_at": "2025-08-16T18:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-025",
+    "commit_at": "2025-08-18T09:00:00.000Z",
+    "deployed_at": "2025-08-19T02:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-026",
+    "commit_at": "2025-08-21T20:00:00.000Z",
+    "deployed_at": "2025-08-21T22:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-027",
+    "commit_at": "2025-08-23T16:00:00.000Z",
+    "deployed_at": "2025-08-23T22:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-028",
+    "commit_at": "2025-08-26T14:00:00.000Z",
+    "deployed_at": "2025-08-26T16:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-029",
+    "commit_at": "2025-08-29T21:00:00.000Z",
+    "deployed_at": "2025-08-30T01:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-030",
+    "commit_at": "2025-08-30T15:00:00.000Z",
+    "deployed_at": "2025-08-31T09:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-031",
+    "commit_at": "2025-09-01T00:00:00.000Z",
+    "deployed_at": "2025-09-01T09:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-ape-032",
+    "commit_at": "2025-09-02T17:00:00.000Z",
+    "deployed_at": "2025-09-03T14:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-033",
+    "commit_at": "2025-09-03T17:00:00.000Z",
+    "deployed_at": "2025-09-04T08:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-09-04T14:00:00.000Z",
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-034",
+    "commit_at": "2025-09-05T02:00:00.000Z",
+    "deployed_at": "2025-09-05T21:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-ape-035",
+    "commit_at": "2025-09-07T06:00:00.000Z",
+    "deployed_at": "2025-09-07T23:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  }
+]

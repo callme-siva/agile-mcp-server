@@ -1,0 +1,258 @@
+[
+  {
+    "id": "dep-aer-001",
+    "commit_at": "2025-07-01T18:00:00.000Z",
+    "deployed_at": "2025-07-02T02:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-002",
+    "commit_at": "2025-07-04T02:00:00.000Z",
+    "deployed_at": "2025-07-04T12:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-003",
+    "commit_at": "2025-07-05T20:00:00.000Z",
+    "deployed_at": "2025-07-06T17:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-004",
+    "commit_at": "2025-07-08T08:00:00.000Z",
+    "deployed_at": "2025-07-09T05:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-07-09T08:00:00.000Z",
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-005",
+    "commit_at": "2025-07-11T09:00:00.000Z",
+    "deployed_at": "2025-07-12T04:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-006",
+    "commit_at": "2025-07-14T15:00:00.000Z",
+    "deployed_at": "2025-07-15T06:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-007",
+    "commit_at": "2025-07-16T14:00:00.000Z",
+    "deployed_at": "2025-07-17T04:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-008",
+    "commit_at": "2025-07-19T16:00:00.000Z",
+    "deployed_at": "2025-07-20T12:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-009",
+    "commit_at": "2025-07-21T14:00:00.000Z",
+    "deployed_at": "2025-07-22T05:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-010",
+    "commit_at": "2025-07-23T05:00:00.000Z",
+    "deployed_at": "2025-07-23T22:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-011",
+    "commit_at": "2025-07-24T03:00:00.000Z",
+    "deployed_at": "2025-07-24T11:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-012",
+    "commit_at": "2025-07-24T14:00:00.000Z",
+    "deployed_at": "2025-07-25T10:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-07-25T11:00:00.000Z",
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-013",
+    "commit_at": "2025-07-27T15:00:00.000Z",
+    "deployed_at": "2025-07-28T08:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-014",
+    "commit_at": "2025-07-30T20:00:00.000Z",
+    "deployed_at": "2025-07-31T13:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-07-31T16:00:00.000Z",
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-015",
+    "commit_at": "2025-08-02T20:00:00.000Z",
+    "deployed_at": "2025-08-03T15:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-016",
+    "commit_at": "2025-08-04T11:00:00.000Z",
+    "deployed_at": "2025-08-04T14:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-017",
+    "commit_at": "2025-08-07T10:00:00.000Z",
+    "deployed_at": "2025-08-07T20:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-018",
+    "commit_at": "2025-08-08T23:00:00.000Z",
+    "deployed_at": "2025-08-09T09:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-019",
+    "commit_at": "2025-08-11T01:00:00.000Z",
+    "deployed_at": "2025-08-11T15:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-08-12T01:00:00.000Z",
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-020",
+    "commit_at": "2025-08-11T13:00:00.000Z",
+    "deployed_at": "2025-08-12T07:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-021",
+    "commit_at": "2025-08-13T06:00:00.000Z",
+    "deployed_at": "2025-08-13T18:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-08-13T19:00:00.000Z",
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-022",
+    "commit_at": "2025-08-15T21:00:00.000Z",
+    "deployed_at": "2025-08-16T05:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-023",
+    "commit_at": "2025-08-16T22:00:00.000Z",
+    "deployed_at": "2025-08-17T07:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-08-17T14:00:00.000Z",
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-024",
+    "commit_at": "2025-08-19T12:00:00.000Z",
+    "deployed_at": "2025-08-20T03:00:00.000Z",
+    "failed": true,
+    "restored_at": "2025-08-20T12:00:00.000Z",
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-025",
+    "commit_at": "2025-08-22T05:00:00.000Z",
+    "deployed_at": "2025-08-22T21:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-026",
+    "commit_at": "2025-08-24T07:00:00.000Z",
+    "deployed_at": "2025-08-24T22:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": true
+  },
+  {
+    "id": "dep-aer-027",
+    "commit_at": "2025-08-26T23:00:00.000Z",
+    "deployed_at": "2025-08-27T08:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-028",
+    "commit_at": "2025-08-28T23:00:00.000Z",
+    "deployed_at": "2025-08-29T07:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-029",
+    "commit_at": "2025-08-30T11:00:00.000Z",
+    "deployed_at": "2025-08-31T07:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-030",
+    "commit_at": "2025-09-01T20:00:00.000Z",
+    "deployed_at": "2025-09-02T04:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-031",
+    "commit_at": "2025-09-04T15:00:00.000Z",
+    "deployed_at": "2025-09-04T18:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  },
+  {
+    "id": "dep-aer-032",
+    "commit_at": "2025-09-07T07:00:00.000Z",
+    "deployed_at": "2025-09-08T01:00:00.000Z",
+    "failed": false,
+    "restored_at": null,
+    "unplanned": false
+  }
+]

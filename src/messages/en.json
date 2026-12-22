@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "locale": "en",
+    "description": "Every user-facing message in the MCP server. Edit wording here, never in handlers."
+  },
+  "error.invalid_input": {
+    "title": "Invalid input",
+    "detail": "Arguments provided to {tool} did not match the expected schema for field(s): {fields}.",
+    "action": "Check the input parameters against the tool schema and try again."
+  },
+  "error.unknown_tool": {
+    "title": "Unknown tool",
+    "detail": "The requested tool '{tool}' is not registered on this server.",
+    "action": "Call tools/list to see available tools."
+  },
+  "error.path_outside_root": {
+    "title": "Access denied",
+    "detail": "Requested file path resolves outside the allowed root directory.",
+    "action": "Specify a path located within the server root directory."
+  },
+  "error.file_too_large": {
+    "title": "File too large",
+    "detail": "File exceeds the maximum allowed size of {max} bytes.",
+    "action": "Provide a smaller file within the size limit."
+  },
+  "error.input_too_large": {
+    "title": "Input too large",
+    "detail": "{what} exceeds the limit of {max} entries or characters.",
+    "action": "Reduce the input size to stay within limits."
+  },
+  "error.file_unreadable": {
+    "title": "File unreadable",
+    "detail": "The file at {path} could not be read or does not exist.",
+    "action": "Verify that the file exists and is accessible."
+  },
+  "error.unknown": {
+    "title": "Unexpected error",
+    "detail": "The tool could not complete this request.",
+    "action": "Check the input values and try again. If it keeps happening, open an issue."
+  },
+  "error.csv_unreadable": {
+    "title": "CSV unreadable",
+    "detail": "Failed to parse CSV file: {reason}.",
+    "action": "Check CSV formatting, headers, and delimiter."
+  },
+  "warning.rows_skipped": {
+    "title": "Some rows were skipped",
+    "detail": "{skipped} rows had invalid date formats and were skipped.",
+    "action": "Check row dates and re-import."
+  },
+  "warning.low_data": {
+    "title": "Small sample size",
+    "detail": "Only {n} throughput samples available; minimum recommended is {min}.",
+    "action": "Collect more historical data for higher confidence forecasts."
+  },
+  "warning.zero_streak": {
+    "title": "Zero throughput streak",
+    "detail": "Detected a consecutive run of {length} periods with zero completed items.",
+    "action": "Review process flow for systemic bottlenecks or blocked periods."
+  },
+  "warning.trend": {
+    "title": "Throughput trend detected",
+    "detail": "Recent delivery rate shows a {direction} trend compared to earlier periods.",
+    "action": "Assess whether recent capacity changes affected delivery."
+  },
+  "warning.unfinished": {
+    "title": "Unfinished simulations",
+    "detail": "{percent}% of Monte Carlo trials did not reach target within the horizon.",
+    "action": "Increase the simulation horizon or inspect delivery cadence."
+  },
+  "info.littles_law_caveat": {
+    "title": "Retrospective consistency check only (not a forecast)",
+    "detail": "Little's Law is a retrospective consistency check, never a forecast. It holds strictly under five conditions: arrivals ≈ departures, started work finishes, similar WIP at start and end, stable average age, and consistent units.",
+    "action": "Verify all five stability conditions held over the observation window before using this check."
+  }
+}

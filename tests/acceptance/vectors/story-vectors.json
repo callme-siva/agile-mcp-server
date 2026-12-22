@@ -1,0 +1,1086 @@
+[
+ {
+  "name": "ideal story",
+  "story": {
+   "title": "Reset password by email",
+   "description": "As a registered user I want to request a reset link so that I can regain access to my account.",
+   "acceptance_criteria": [
+    "Given a registered email, when I request a reset, then a link is emailed within 5 minutes",
+    "An unknown email shows a generic confirmation"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "pass"
+  }
+ },
+ {
+  "name": "no benefit",
+  "story": {
+   "title": "Add export",
+   "description": "As an analyst I want to export the report to CSV.",
+   "acceptance_criteria": [
+    "Export returns a CSV file"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "fail",
+     "reasons": [
+      "no_benefit"
+     ]
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "technical benefit",
+  "story": {
+   "title": "Cache product data",
+   "description": "As a developer I want a cache layer so that the database load drops.",
+   "acceptance_criteria": [
+    "Cache hit rate is above 80 percent"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "warn",
+     "reasons": [
+      "technical_benefit"
+     ]
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "compound title",
+  "story": {
+   "title": "Search and filter orders",
+   "description": "As a clerk I want to search and filter orders so that I find them quickly.",
+   "acceptance_criteria": [
+    "Search returns matching orders",
+    "Filter by status shows only that status"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "warn",
+     "reasons": [
+      "compound_title"
+     ]
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "slash in title counts as compound",
+  "story": {
+   "title": "Import/export contacts",
+   "description": "As a salesperson I want to move contacts in and out so that I keep my list current.",
+   "acceptance_criteria": [
+    "Import accepts a CSV file",
+    "Export returns a CSV file"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "warn",
+     "reasons": [
+      "compound_title"
+     ]
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "no acceptance criteria",
+  "story": {
+   "title": "Show order history",
+   "description": "As a customer I want to see my past orders so that I can reorder quickly.",
+   "acceptance_criteria": [],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "fail",
+     "reasons": [
+      "no_ac"
+     ]
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "criteria not measurable",
+  "story": {
+   "title": "Friendly dashboard",
+   "description": "As a manager I want a friendly dashboard so that I enjoy checking progress.",
+   "acceptance_criteria": [
+    "It works nicely"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "warn",
+     "reasons": [
+      "not_measurable"
+     ]
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "one dependency link",
+  "story": {
+   "title": "Pay by card",
+   "description": "As a shopper I want to pay by card so that checkout is quick.",
+   "acceptance_criteria": [
+    "Payment succeeds within 10 seconds"
+   ],
+   "links": [
+    {
+     "type": "depends_on",
+     "target": "PAY-1"
+    }
+   ]
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "warn",
+     "reasons": [
+      "dependency"
+     ]
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "blocked_by link counts like depends_on",
+  "story": {
+   "title": "Pay by card",
+   "description": "As a shopper I want to pay by card so that checkout is quick.",
+   "acceptance_criteria": [
+    "Payment succeeds within 10 seconds"
+   ],
+   "links": [
+    {
+     "type": "blocked_by",
+     "target": "PAY-1"
+    }
+   ]
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "warn",
+     "reasons": [
+      "dependency"
+     ]
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "other link types are ignored",
+  "story": {
+   "title": "Pay by card",
+   "description": "As a shopper I want to pay by card so that checkout is quick.",
+   "acceptance_criteria": [
+    "Payment succeeds within 10 seconds"
+   ],
+   "links": [
+    {
+     "type": "relates_to",
+     "target": "PAY-1"
+    }
+   ]
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "pass"
+  }
+ },
+ {
+  "name": "two dependency signals",
+  "story": {
+   "title": "Invoice approval",
+   "description": "As a finance lead I want invoices routed for approval so that spend is controlled. This depends on the billing API. Blocked by legal approval.",
+   "acceptance_criteria": [
+    "An invoice above 500 euros is routed to a second approver"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "fail",
+     "reasons": [
+      "multiple_dependencies"
+     ]
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "waiting on text signal",
+  "story": {
+   "title": "Approve leave",
+   "description": "As a manager I want to approve leave requests so that planning stays accurate. We are waiting on HR.",
+   "acceptance_criteria": [
+    "Approval updates the calendar within 1 minute"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "warn",
+     "reasons": [
+      "dependency"
+     ]
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "over-specified UI",
+  "story": {
+   "title": "Save draft",
+   "description": "As a user I want to save my draft so that I do not lose work. The button must be blue #0055ff with padding.",
+   "acceptance_criteria": [
+    "Saving a draft shows a confirmation within 2 seconds"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "warn",
+     "reasons": [
+      "over_specified"
+     ]
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "heavily over-specified UI",
+  "story": {
+   "title": "Save draft",
+   "description": "As a user I want to save my draft so that I do not lose work. Use a dropdown, a checkbox, the color #fff and 8px padding on the button.",
+   "acceptance_criteria": [
+    "Saving a draft shows a confirmation within 2 seconds"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "fail",
+     "reasons": [
+      "over_specified"
+     ]
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "two unknowns",
+  "story": {
+   "title": "Upload documents",
+   "description": "As a clerk I want to upload documents so that records are complete. TBD how to handle large files.",
+   "acceptance_criteria": [
+    "Supports PDF and Word files, etc. up to 10 MB"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "fail",
+     "reasons": [
+      "unknowns"
+     ]
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "one unknown",
+  "story": {
+   "title": "Upload documents",
+   "description": "As a clerk I want to upload documents so that records are complete. Somehow handle large files.",
+   "acceptance_criteria": [
+    "Files up to 10 MB upload within 30 seconds"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "warn",
+     "reasons": [
+      "unknowns"
+     ]
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "eight criteria is too many",
+  "story": {
+   "title": "Edit profile",
+   "description": "As a member I want to edit my profile so that my details stay current.",
+   "acceptance_criteria": [
+    "Field 0 must be saved when I confirm",
+    "Field 1 must be saved when I confirm",
+    "Field 2 must be saved when I confirm",
+    "Field 3 must be saved when I confirm",
+    "Field 4 must be saved when I confirm",
+    "Field 5 must be saved when I confirm",
+    "Field 6 must be saved when I confirm",
+    "Field 7 must be saved when I confirm"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "fail",
+     "reasons": [
+      "too_many_ac"
+     ]
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "six criteria is many",
+  "story": {
+   "title": "Edit profile",
+   "description": "As a member I want to edit my profile so that my details stay current.",
+   "acceptance_criteria": [
+    "Field 0 must be saved when I confirm",
+    "Field 1 must be saved when I confirm",
+    "Field 2 must be saved when I confirm",
+    "Field 3 must be saved when I confirm",
+    "Field 4 must be saved when I confirm",
+    "Field 5 must be saved when I confirm"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "warn",
+     "reasons": [
+      "many_ac"
+     ]
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "seven criteria is still only many",
+  "story": {
+   "title": "Edit profile",
+   "description": "As a member I want to edit my profile so that my details stay current.",
+   "acceptance_criteria": [
+    "Field 0 must be saved when I confirm",
+    "Field 1 must be saved when I confirm",
+    "Field 2 must be saved when I confirm",
+    "Field 3 must be saved when I confirm",
+    "Field 4 must be saved when I confirm",
+    "Field 5 must be saved when I confirm",
+    "Field 6 must be saved when I confirm"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "warn",
+     "reasons": [
+      "many_ac"
+     ]
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "long text",
+  "story": {
+   "title": "Weekly overview",
+   "description": "As a planner I want a weekly overview so that I can balance workload across the team. The overview lists every person with their allocated hours for the week and highlights anyone above the agreed limit. The overview lists every person with their allocated hours for the week and highlights anyone above the agreed limit. The overview lists every person with their allocated hours for the week and highlights anyone above the agreed limit. The overview lists every person with their allocated hours for the week and highlights anyone above the agreed limit. The overview lists every person with their allocated hours for the week and highlights anyone above the agreed limit. The overview lists every person with their allocated hours for the week and highlights anyone above the agreed limit. The overview lists every person with their allocated hours for the week and highlights anyone above the agreed limit.",
+   "acceptance_criteria": [
+    "The overview shows hours for every person"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "warn",
+     "reasons": [
+      "long_text"
+     ]
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "warn"
+  }
+ },
+ {
+  "name": "technical story with no benefit",
+  "story": {
+   "title": "Migrate the database schema",
+   "description": "Move the orders table to the new schema.",
+   "acceptance_criteria": [
+    "Migration completes with 0 errors"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "fail",
+     "reasons": [
+      "no_benefit"
+     ]
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "compound and many criteria",
+  "story": {
+   "title": "Search or filter orders",
+   "description": "As a clerk I want to look up orders so that I find them quickly.",
+   "acceptance_criteria": [
+    "Rule 0 must hold",
+    "Rule 1 must hold",
+    "Rule 2 must hold",
+    "Rule 3 must hold",
+    "Rule 4 must hold",
+    "Rule 5 must hold",
+    "Rule 6 must hold",
+    "Rule 7 must hold"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "fail",
+     "reasons": [
+      "too_many_ac",
+      "compound_title"
+     ]
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ },
+ {
+  "name": "benefit with in order to",
+  "story": {
+   "title": "Download invoices",
+   "description": "As an accountant I want to download invoices in order to file taxes on time.",
+   "acceptance_criteria": [
+    "Download returns a PDF within 5 seconds"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "pass"
+  }
+ },
+ {
+  "name": "tech word before the benefit is fine",
+  "story": {
+   "title": "Show API usage",
+   "description": "As an admin I want to see API usage so that I can plan capacity.",
+   "acceptance_criteria": [
+    "Usage shows the last 30 days"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "pass",
+     "reasons": []
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "pass"
+  }
+ },
+ {
+  "name": "exactly four UI details is a fail",
+  "story": {
+   "title": "Save draft",
+   "description": "As a user I want to save my draft so that I do not lose work. The button must be #0055ff with padding and color.",
+   "acceptance_criteria": [
+    "Saving a draft shows a confirmation within 2 seconds"
+   ],
+   "links": []
+  },
+  "expected": {
+   "letters": {
+    "I": {
+     "status": "pass",
+     "reasons": []
+    },
+    "N": {
+     "status": "fail",
+     "reasons": [
+      "over_specified"
+     ]
+    },
+    "V": {
+     "status": "pass",
+     "reasons": []
+    },
+    "E": {
+     "status": "pass",
+     "reasons": []
+    },
+    "S": {
+     "status": "pass",
+     "reasons": []
+    },
+    "T": {
+     "status": "pass",
+     "reasons": []
+    }
+   },
+   "verdict": "fail"
+  }
+ }
+]

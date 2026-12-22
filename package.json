@@ -1,0 +1,63 @@
+{
+  "name": "@callme-siva/agile-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Agile delivery metrics: flow, Monte Carlo forecasts, story readiness and DORA",
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@10.5.2",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "agile-mcp-server": "./dist/server.js"
+  },
+  "files": [
+    "dist",
+    "src/messages/en.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "tsx src/server.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "make-samples": "tsx scripts/make_samples.ts",
+    "inspect": "npx -y @modelcontextprotocol/inspector node --import tsx src/server.ts --root ./data"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^5.1.2",
+    "ajv": "^8.20.0",
+    "eslint": "^9.39.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "author": "Sivakumar Periasamy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/callme-siva/agile-mcp-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "agile",
+    "scrum",
+    "kanban",
+    "dora",
+    "monte-carlo",
+    "flow-metrics"
+  ]
+}
